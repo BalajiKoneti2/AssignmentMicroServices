@@ -1,0 +1,93 @@
+
+services:
+  sqlserver:
+    image: mcr.microsoft.com/mssql/server:2022-latest
+    container_name: sqlserver
+    environment:
+      SA_PASSWORD: "StrongPassword@123"
+      ACCEPT_EULA: "Y"
+    ports:
+      - "1433:1433"
+    volumes:
+      - sqlserver_data:/var/opt/mssql
+    networks:
+      - backend
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD-SHELL", "/opt/mssql-tools/bin/sqlcmd -S localhost -U sa -P \"StrongPassword@123\" -Q \"SELECT 1\" || exit 1"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+
+  azurite:
+    image: mcr.microsoft.com/azure-storage/azurite:latest
+    container_name: azurite
+    command: "azurite-blob --blobHost 0.0.0.0 --blobPort 10000"
+    ports:
+    - "10000:10000"
+    volumes:
+    - azurite_data:/data
+    networks:
+    - backend
+
+
+  product.webapi:
+    build:
+      context: ./Product.Webapi
+      dockerfile: Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    environment:
+      - ASPNETCORE_URLS=http://+:80
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=ProductsDb;User Id=sa;Password=StrongPassword@123;TrustServerCertificate=True;
+      - AzureBlob__ConnectionString=DefaultEndpointsProtocol=http;AccountName=devstoreaccount1;AccountKey=Eby8vdM02xNoGPpQzVhXrQ8x4GvYj1l4GxO7Jc8=;BlobEndpoint=http://azurite:10000/devstoreaccount1;
+      - AzureBlob__ContainerName=product-images
+
+    ports:
+      - "5112:80"
+    depends_on:
+      - sqlserver
+    networks:
+      - backend
+      
+
+  orders.webapi:
+    build:
+      context: ./Orders.Webapi
+      dockerfile: Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    environment:
+      - ASPNETCORE_URLS=http://+:80
+      - ConnectionStrings__DefaultConnection=Server=sqlserver,1433;Database=OrdersDb;User Id=sa;Password=StrongPassword@123;TrustServerCertificate=True;
+    ports:
+      - "5224:80"
+    depends_on:
+      - sqlserver
+      - product.webapi
+ 
+    networks:
+      - backend
+
+  gateway.webapi:
+    build:
+      context: ./Gateway.Webapi
+      dockerfile: Dockerfile
+      args:
+        BUILD_CONFIGURATION: Release
+    environment:
+      - ASPNETCORE_URLS=http://+:80
+    ports:
+      - "5104:80"
+    depends_on:
+      - product.webapi
+      - orders.webapi
+    networks:
+      - backend
+
+networks:
+  backend:
+    driver: bridge
+volumes:
+  sqlserver_data:
+  azurite_data:

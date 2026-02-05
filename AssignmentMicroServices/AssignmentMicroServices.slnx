@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path=".dockerignore" />
+    <File Path="docker-compose.dcproj" />
+    <File Path="docker-compose.override.yml" />
+    <File Path="docker-compose.yml" />
+    <File Path="launchSettings.json" />
+  </Folder>
+  <Project Path="Gateway.Webapi/Gateway.Webapi.csproj" />
+  <Project Path="Orders.Webapi/Orders.Webapi.csproj" />
+  <Project Path="Product.Webapi/Product.Webapi.csproj" />
+</Solution>

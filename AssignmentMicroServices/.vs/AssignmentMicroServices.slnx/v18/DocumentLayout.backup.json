@@ -1,0 +1,857 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Dot net projects\\AssignmentMicroServices\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\services\\blobstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\services\\blobstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\services\\iblobstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\services\\iblobstorageservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|F:\\Dot net projects\\AssignmentMicroServices\\docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}",
+      "RelativeMoniker": "D:0:0:{089100B1-113F-4E66-888A-E83F3999EAFD}|Solution Items{089100B1-113F-4E66-888A-E83F3999EAFD}|solutionrelative:docker-compose.yml||{06C066C6-04A2-4E5D-8202-439FD4234EF1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\controllers\\productscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3930DB-AAD4-1C51-D8D9-113E065DCB59}|Gateway.Webapi\\Gateway.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\gateway.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EA3930DB-AAD4-1C51-D8D9-113E065DCB59}|Gateway.Webapi\\Gateway.Webapi.csproj|solutionrelative:gateway.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\globalexceptionmiddleware.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3930DB-AAD4-1C51-D8D9-113E065DCB59}|Gateway.Webapi\\Gateway.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\gateway.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EA3930DB-AAD4-1C51-D8D9-113E065DCB59}|Gateway.Webapi\\Gateway.Webapi.csproj|solutionrelative:gateway.webapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\services\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3930DB-AAD4-1C51-D8D9-113E065DCB59}|Gateway.Webapi\\Gateway.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\gateway.webapi\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EA3930DB-AAD4-1C51-D8D9-113E065DCB59}|Gateway.Webapi\\Gateway.Webapi.csproj|solutionrelative:gateway.webapi\\ocelot.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\models\\productmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\models\\productimagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\models\\productimagemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\models\\azurebloboptionsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\models\\azurebloboptionsmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\data\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\data\\products.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\migrations\\20260205074457_addproductimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\migrations\\20260205074457_addproductimage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\services\\productserviceclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\services\\productserviceclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\controllers\\orderscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\models\\createorderrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\models\\createorderrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\models\\orderitemrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\models\\orderitemrequestmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\data\\productdbcontextclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\data\\productdbcontextclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\data\\ordersdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\data\\ordersdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\migrations\\productdbcontextclassmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\migrations\\productdbcontextclassmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\data\\orderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\data\\orderitems.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3930DB-AAD4-1C51-D8D9-113E065DCB59}|Gateway.Webapi\\Gateway.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\gateway.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EA3930DB-AAD4-1C51-D8D9-113E065DCB59}|Gateway.Webapi\\Gateway.Webapi.csproj|solutionrelative:gateway.webapi\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EA3930DB-AAD4-1C51-D8D9-113E065DCB59}|Gateway.Webapi\\Gateway.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\gateway.webapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{EA3930DB-AAD4-1C51-D8D9-113E065DCB59}|Gateway.Webapi\\Gateway.Webapi.csproj|solutionrelative:gateway.webapi\\dockerfile||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\repositories\\ordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\repositories\\ordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\repositories\\iordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\repositories\\iordersrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\models\\ordersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\models\\ordersmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\models\\productavailabilityresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\models\\productavailabilityresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\models\\productavailabilityresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\models\\productavailabilityresponsemodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\services\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\services\\iproductserviceclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\services\\iproductserviceclient.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\data\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\data\\orders.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\repositories\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\orders.webapi\\migrations\\20260204094620_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C785A2AB-8498-FEFE-BB8F-580ED6A1091A}|Orders.Webapi\\Orders.Webapi.csproj|solutionrelative:orders.webapi\\migrations\\20260204094620_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|f:\\dot net projects\\assignmentmicroservices\\product.webapi\\migrations\\20260204084936_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8B2E175-F825-0B06-575C-2B65B495A187}|Product.Webapi\\Product.Webapi.csproj|solutionrelative:product.webapi\\migrations\\20260204084936_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c6f34f0d-7ae5-4f3a-be61-fe0c21ae9eb8}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Gateway.Webapi\\appsettings.json",
+              "RelativeDocumentMoniker": "Gateway.Webapi\\appsettings.json",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Gateway.Webapi\\appsettings.json",
+              "RelativeToolTip": "Gateway.Webapi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-05T12:01:12.791Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Program.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Program.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Program.cs",
+              "RelativeToolTip": "Product.Webapi\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T14:19:07.21Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Program.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Program.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Program.cs",
+              "RelativeToolTip": "Orders.Webapi\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACEAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:08:20.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\appsettings.json",
+              "RelativeDocumentMoniker": "Orders.Webapi\\appsettings.json",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\appsettings.json",
+              "RelativeToolTip": "Orders.Webapi\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T07:34:35.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\appsettings.json",
+              "RelativeDocumentMoniker": "Product.Webapi\\appsettings.json",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\appsettings.json",
+              "RelativeToolTip": "Product.Webapi\\appsettings.json",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAABwAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-03T14:18:19.623Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProductsController.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Controllers\\ProductsController.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Controllers\\ProductsController.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Controllers\\ProductsController.cs",
+              "RelativeToolTip": "Product.Webapi\\Controllers\\ProductsController.cs",
+              "ViewState": "AgIAAJ4AAAAAAAAAAAAswKYAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T14:05:07.777Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BlobStorageService.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Services\\BlobStorageService.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Services\\BlobStorageService.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Services\\BlobStorageService.cs",
+              "RelativeToolTip": "Product.Webapi\\Services\\BlobStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T07:54:21.634Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "docker-compose.yml",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\docker-compose.yml",
+              "RelativeDocumentMoniker": "docker-compose.yml",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\docker-compose.yml",
+              "RelativeToolTip": "docker-compose.yml",
+              "ViewState": "AgIAADkAAAAAAAAAAAAmwFAAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003775|",
+              "WhenOpened": "2026-02-04T07:54:19.295Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "IBlobStorageService.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Services\\IBlobStorageService.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Services\\IBlobStorageService.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Services\\IBlobStorageService.cs",
+              "RelativeToolTip": "Product.Webapi\\Services\\IBlobStorageService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T07:47:20.395Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "GlobalExceptionMiddleware.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\GlobalExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\GlobalExceptionMiddleware.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\GlobalExceptionMiddleware.cs",
+              "RelativeToolTip": "Orders.Webapi\\GlobalExceptionMiddleware.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:04:37.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GlobalExceptionMiddleware.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\GlobalExceptionMiddleware.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\GlobalExceptionMiddleware.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\GlobalExceptionMiddleware.cs",
+              "RelativeToolTip": "Product.Webapi\\GlobalExceptionMiddleware.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAgwD0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T12:02:47.078Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ocelot.json",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Gateway.Webapi\\ocelot.json",
+              "RelativeDocumentMoniker": "Gateway.Webapi\\ocelot.json",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Gateway.Webapi\\ocelot.json",
+              "RelativeToolTip": "Gateway.Webapi\\ocelot.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T08:01:39.432Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Services\\IProductService.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Services\\IProductService.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Services\\IProductService.cs",
+              "RelativeToolTip": "Product.Webapi\\Services\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAwAAAAuAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T14:00:02.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Services\\ProductService.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Services\\ProductService.cs",
+              "RelativeToolTip": "Product.Webapi\\Services\\ProductService.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAD4v1UAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T14:00:50.911Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Gateway.Webapi\\Program.cs",
+              "RelativeDocumentMoniker": "Gateway.Webapi\\Program.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Gateway.Webapi\\Program.cs",
+              "RelativeToolTip": "Gateway.Webapi\\Program.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAAACYAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T08:00:01.013Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ProductModel.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Models\\ProductModel.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Models\\ProductModel.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Models\\ProductModel.cs",
+              "RelativeToolTip": "Product.Webapi\\Models\\ProductModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:26:44.943Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Repositories\\ProductRepository.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "Product.Webapi\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAYwCQAAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T13:45:00.598Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProductImageModel.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Models\\ProductImageModel.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Models\\ProductImageModel.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Models\\ProductImageModel.cs",
+              "RelativeToolTip": "Product.Webapi\\Models\\ProductImageModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T07:53:31.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "AzureBlobOptionsModel.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Models\\AzureBlobOptionsModel.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Models\\AzureBlobOptionsModel.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Models\\AzureBlobOptionsModel.cs",
+              "RelativeToolTip": "Product.Webapi\\Models\\AzureBlobOptionsModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T07:46:46.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "20260205074457_AddProductImage.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Migrations\\20260205074457_AddProductImage.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Migrations\\20260205074457_AddProductImage.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Migrations\\20260205074457_AddProductImage.cs",
+              "RelativeToolTip": "Product.Webapi\\Migrations\\20260205074457_AddProductImage.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T07:44:59.129Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProductServiceClient.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Services\\ProductServiceClient.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Services\\ProductServiceClient.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Services\\ProductServiceClient.cs",
+              "RelativeToolTip": "Orders.Webapi\\Services\\ProductServiceClient.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAwCAAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:06:05.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Products.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Data\\Products.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Data\\Products.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Data\\Products.cs",
+              "RelativeToolTip": "Product.Webapi\\Data\\Products.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:28:57.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "OrdersController.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Controllers\\OrdersController.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Controllers\\OrdersController.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Controllers\\OrdersController.cs",
+              "RelativeToolTip": "Orders.Webapi\\Controllers\\OrdersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:43:47.573Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CreateOrderRequestModel.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Models\\CreateOrderRequestModel.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Models\\CreateOrderRequestModel.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Models\\CreateOrderRequestModel.cs",
+              "RelativeToolTip": "Orders.Webapi\\Models\\CreateOrderRequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:03:07.751Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "OrderItemRequestModel.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Models\\OrderItemRequestModel.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Models\\OrderItemRequestModel.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Models\\OrderItemRequestModel.cs",
+              "RelativeToolTip": "Orders.Webapi\\Models\\OrderItemRequestModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:03:35.524Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Dockerfile",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Dockerfile",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Dockerfile",
+              "RelativeToolTip": "Orders.Webapi\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-04T07:38:46.909Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Orders.Webapi\\appsettings.Development.json",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\appsettings.Development.json",
+              "RelativeToolTip": "Orders.Webapi\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T09:24:07.606Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Product.Webapi\\appsettings.Development.json",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\appsettings.Development.json",
+              "RelativeToolTip": "Product.Webapi\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T09:24:37.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ProductDBContextClass.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Data\\ProductDBContextClass.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Data\\ProductDBContextClass.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Data\\ProductDBContextClass.cs",
+              "RelativeToolTip": "Product.Webapi\\Data\\ProductDBContextClass.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwBYAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-02T14:29:34.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "OrdersDbContext.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Data\\OrdersDbContext.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Data\\OrdersDbContext.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Data\\OrdersDbContext.cs",
+              "RelativeToolTip": "Orders.Webapi\\Data\\OrdersDbContext.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAQwAsAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:12:12.991Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "20260204094620_InitialCreate.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Migrations\\20260204094620_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Migrations\\20260204094620_InitialCreate.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Migrations\\20260204094620_InitialCreate.cs",
+              "RelativeToolTip": "Orders.Webapi\\Migrations\\20260204094620_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T09:46:21.305Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "ProductDBContextClassModelSnapshot.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Migrations\\ProductDBContextClassModelSnapshot.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Migrations\\ProductDBContextClassModelSnapshot.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Migrations\\ProductDBContextClassModelSnapshot.cs",
+              "RelativeToolTip": "Product.Webapi\\Migrations\\ProductDBContextClassModelSnapshot.cs",
+              "ViewState": "AgIAABMAAAAAAAAAAAAQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T08:51:13.187Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "20260204084936_InitialCreate.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Migrations\\20260204084936_InitialCreate.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Migrations\\20260204084936_InitialCreate.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Migrations\\20260204084936_InitialCreate.cs",
+              "RelativeToolTip": "Product.Webapi\\Migrations\\20260204084936_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAIBZwAwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T08:49:36.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Orders.Webapi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T08:30:09.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Product.Webapi\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Product.Webapi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T08:32:03.861Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Gateway.Webapi\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Gateway.Webapi\\Properties\\launchSettings.json",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Gateway.Webapi\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Gateway.Webapi\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T08:32:28.391Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "OrderItems.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Data\\OrderItems.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Data\\OrderItems.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Data\\OrderItems.cs",
+              "RelativeToolTip": "Orders.Webapi\\Data\\OrderItems.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T05:59:38.607Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Dockerfile",
+              "RelativeDocumentMoniker": "Product.Webapi\\Dockerfile",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Dockerfile",
+              "RelativeToolTip": "Product.Webapi\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-04T07:38:07.753Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Dockerfile",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Gateway.Webapi\\Dockerfile",
+              "RelativeDocumentMoniker": "Gateway.Webapi\\Dockerfile",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Gateway.Webapi\\Dockerfile",
+              "RelativeToolTip": "Gateway.Webapi\\Dockerfile",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001001|",
+              "WhenOpened": "2026-02-04T07:39:02.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "ProductAvailabilityResponseModel.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Models\\ProductAvailabilityResponseModel.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Models\\ProductAvailabilityResponseModel.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Models\\ProductAvailabilityResponseModel.cs",
+              "RelativeToolTip": "Product.Webapi\\Models\\ProductAvailabilityResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:27:30.754Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "OrdersRepository.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Repositories\\OrdersRepository.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Repositories\\OrdersRepository.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Repositories\\OrdersRepository.cs",
+              "RelativeToolTip": "Orders.Webapi\\Repositories\\OrdersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:17:21.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "OrdersModel.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Models\\OrdersModel.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Models\\OrdersModel.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Models\\OrdersModel.cs",
+              "RelativeToolTip": "Orders.Webapi\\Models\\OrdersModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:09:48.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "IOrdersRepository.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Repositories\\IOrdersRepository.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Repositories\\IOrdersRepository.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Repositories\\IOrdersRepository.cs",
+              "RelativeToolTip": "Orders.Webapi\\Repositories\\IOrdersRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:15:27.024Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Services\\OrderService.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Services\\OrderService.cs",
+              "RelativeToolTip": "Orders.Webapi\\Services\\OrderService.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAQwDAAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:38:10.614Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "ProductAvailabilityResponseModel.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Models\\ProductAvailabilityResponseModel.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Models\\ProductAvailabilityResponseModel.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Models\\ProductAvailabilityResponseModel.cs",
+              "RelativeToolTip": "Orders.Webapi\\Models\\ProductAvailabilityResponseModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:04:28.388Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Services\\IOrderService.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Services\\IOrderService.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Services\\IOrderService.cs",
+              "RelativeToolTip": "Orders.Webapi\\Services\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAgAAABOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T06:36:44.7Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "IProductServiceClient.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Services\\IProductServiceClient.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Services\\IProductServiceClient.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Services\\IProductServiceClient.cs",
+              "RelativeToolTip": "Orders.Webapi\\Services\\IProductServiceClient.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAqAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T07:05:30.367Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Orders.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Data\\Orders.cs",
+              "RelativeDocumentMoniker": "Orders.Webapi\\Data\\Orders.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Orders.Webapi\\Data\\Orders.cs",
+              "RelativeToolTip": "Orders.Webapi\\Data\\Orders.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T05:58:24.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Repositories\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Product.Webapi\\Repositories\\IProductRepository.cs",
+              "ToolTip": "F:\\Dot net projects\\AssignmentMicroServices\\Product.Webapi\\Repositories\\IProductRepository.cs",
+              "RelativeToolTip": "Product.Webapi\\Repositories\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-03T13:27:38.88Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

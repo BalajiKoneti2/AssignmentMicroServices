@@ -1,0 +1,19 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Gateway.Webapi\\Gateway.Webapi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Orders.Webapi\\Orders.Webapi.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "Product.Webapi\\Product.Webapi.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
